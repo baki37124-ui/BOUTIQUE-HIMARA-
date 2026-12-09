@@ -1,0 +1,6 @@
+{
+  "name": "ArcEdge — Infrastructure Edge & Sécurité Réseau",
+  "description": "Plateforme européenne d'exécution edge computing, routage Anycast et protection réseau souveraine à ultra-faible latence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
